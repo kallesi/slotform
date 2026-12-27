@@ -1,0 +1,25 @@
+Slotform | Laser Cut Drawer Divider Generator, Custom SVG & DXF, Interlocking Grid, Batch Layout and Pricing Tool
+
+US$29 one-time download
+
+A customer wants a 440 × 340 mm drawer divided into twelve sections. Two compartments need to be wider. They want a price for five inserts.
+
+Enter their measurements once. Slotform draws the joints, lays out the parts on your sheets and calculates a selling price from your own costs. Change the spacing or material thickness and regenerate the whole order without redrawing a single slot.
+
+YOU RECEIVE
+• An offline browser app for one maker, with permission to sell finished physical dividers
+• Five editable example jobs and a two-piece SVG fit test
+• SVG and DXF export in millimetres, including kerf and fit adjustment
+• Numbered layout sheets and assembly instructions for each job
+• A reusable job file and an editable customer quote you can print to PDF
+
+DESIGN LIMITS
+Open, rectangular interlocking strips. No frame or base. The drawer walls provide the outside edges. From 2 to 16 rows and columns. Up to 25 identical grids per job. A whole strip must fit your sheet with 5 mm margins. The layout may rotate parts. Check grain direction. No guarantee of optimal stock use.
+
+REQUIREMENTS
+Extract the ZIP on a computer. Open Slotform-Workshop.html in current desktop Chrome or Edge with local HTML and downloads allowed. No subscription or login. Cutting requires a compatible laser, appropriate software and laser-safe material. This digital product does not include physical dividers, machine settings or fabrication services.
+
+TEST FIRST
+Measure actual material thickness and kerf. Check scale at import. Do not apply a second kerf offset. Always test fit on scrap. The preview illustrates the assembly. It is not a guarantee of real-world fit. Pricing uses your estimates and excludes taxes.
+
+You can sell the physical goods you make. Please do not share, resell or sublicense the app, templates or generated digital cut files.

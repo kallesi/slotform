@@ -1,0 +1,62 @@
+SLOTFORM WORKSHOP    /    Start here
+
+1    Extract the entire ZIP. Open Slotform-Workshop.html on a computer in a
+     current version of Chrome or Edge. Local HTML, JavaScript and downloads
+     must be allowed. No account or internet connection is needed.
+
+2    Click Open job and try one of the files in Examples. They are illustrative
+     starting points only. Change the dimensions to suit your actual drawer,
+     sheet and laser. Use millimetres throughout. All job data stays local.
+     Click Save job before closing or refreshing to keep your changes.
+
+3    Measure inside width and depth at several points. Use the smallest.
+     Set height below obstructions. Allow for handles, hardware and drawer
+     taper. Side clearance comes off both ends. The grid has no outer frame.
+     Choose equal counts or specify the first N−1 clear spans per direction.
+     The last compartment takes the remaining clear space.
+
+4    Measure actual thickness with calipers. Use matching scrap and settings
+     to cut a 30 mm square path with compensation off. The difference between
+     30 mm and the measured outside size of the square estimates full kerf.
+     Average several cuts. The same kerf must work in both directions.
+
+5    Enter thickness, full kerf and desired finished slot clearance (Fit).
+     Start with +0.05 mm for a trial. Download the fit test again after any
+     change. Import at 1:1, mm, no offsets. Each test strip's outer path is
+     40 mm plus kerf by 20 mm plus kerf. Cut both and try the joint.
+     If tight, increase Fit by 0.05 mm and repeat. If loose, reduce it.
+     The included Sample-fit.svg uses 3 mm stock, 0.15 kerf and +0.05 fit.
+     Test a complete insert before committing to a batch.
+
+6    Review Cut layout for bed size, clamps and grain. The engine allows
+     90 degree rotation. Verify that every cut is on supported stock.
+     Set up your laser according to its manufacturer's instructions, with
+     ventilation, supervision and suitable laser-safe materials. No PVC.
+     Do not leave a running laser unattended.
+
+7    In Pricing enter the number of matching grids. The app packs all sets
+     together. Use total labour minutes and total other costs for the order.
+     Use one currency throughout. Beam time is path length / speed. It omits
+     acceleration, travel and pauses. Divide speed by pass count for a rough
+     multipass estimate. Include overheads, failed cuts and setup yourself.
+     Price = total costs / (1 − selling fee fraction − target margin fraction).
+     The estimate rounds up to cents. It does not include sales tax.
+
+8    Click Download ZIP and extract the job. For each sheet choose either
+     SVG or DXF. They are alternatives. Never cut both. Check scale, closed
+     paths, alignment and cut order in your machine software. Assign your
+     own settings. Layout.html is a visual reference only. Use Assembly.txt
+     to identify the pieces and slot them together.
+
+9    Open Customer-quote.html. Edit shaded fields including currency, terms,
+     material and contact details. Print to PDF before closing. Edits are
+     temporary. Send only the reviewed PDF. Private-job.json includes costs.
+     Reload it with Open job to revise your order.
+
+License
+One user may use this edition on their own devices and sell finished physical
+organizers. No resale or distribution of software, templates or digital cut
+files. Third-party notices are available under Notices. You are responsible
+for checking the design, materials and equipment. Mandatory rights apply.
+For help, contact the seller through your receipt with your browser, import
+software, measurements and a description. Do not send customer details.

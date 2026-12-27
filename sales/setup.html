@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Launch Slotform</title>
+<style>body{margin:55px auto;max-width:680px;padding:0 20px;font:17px/1.6 Arial;color:#172135;background:#f4f7fc}h1{font-size:42px;letter-spacing:-2px;line-height:1.1}h2{font-size:22px;margin-top:30px}button,input{box-sizing:border-box;font:inherit;border:1px solid #d3def0;border-radius:10px;padding:12px;width:100%;margin-bottom:10px}button{background:#2156e3;color:white;cursor:pointer}a,small{color:#2156e3;font-weight:bold}pre{white-space:pre-wrap;background:white;padding:18px;border:1px solid #eee;border-radius:12px;font:15px/1.55 Arial}summary{cursor:pointer}</style>
+<small>SLOTFORM / PRIVATE LAUNCH KIT</small><h1>Launch your maker tool</h1>
+<p>Keep this kit private. Only Slotform-Workshop.zip goes to customers. The free website is optional.</p>
+<h2>1. Verify the product</h2>
+<p>Extract Slotform-Workshop.zip. Open START.txt, test the examples and check file scale in your laser software. Cut a test joint and one complete insert before claiming physical fit. Check the name is available and review local seller obligations.</p>
+<h2>2. Publish the paid download</h2>
+<p>Create a digital product with instant delivery on a marketplace that permits this format or a storefront such as <a href="https://gumroad.com/" target="_blank" rel="noopener">Gumroad</a>. Complete payout setup, review fees and refund terms. Start at US$29. Upload the gallery, listing copy and only the buyer ZIP. Check download and receipt delivery with the platform’s test mode. Read Operator.md for inbound channels.</p>
+<details><summary>View product listing</summary><pre>LISTING</pre></details>
+<h2>3. Connect the free designer</h2>
+<p>Paste your live product page URL without tracking parameters. This creates a single connected website file locally.</p>
+<form><input aria-label="Product URL" required type="url" placeholder="https://yourstore.gumroad.com/l/slotform"><button>Download index.html</button></form>
+<p id="status" role="status"></p>
+<h2>4. Publish the free tool</h2>
+<p>Put index.html alone into an empty folder. In <a href="https://dash.cloudflare.com/" target="_blank" rel="noopener">Cloudflare</a> choose Workers &amp; Pages, create a Pages project with Direct Upload and deploy that folder. Open your pages.dev address, export the free grid and confirm the Workshop purchase button opens your product page. Never publish your repository or private kit.</p>
+<script>
+document.querySelector('form').onsubmit=e=>{
+ e.preventDefault()
+ const u=document.querySelector('input').value.trim(),status=document.querySelector('#status')
+ if(!/^https:\/\/[a-zA-Z0-9.-]+\/[a-zA-Z0-9_./-]+$/.test(u)){status.textContent='Use the plain HTTPS product URL without a query string.';return}
+ const a=document.createElement('a')
+ const html=atob('TEMPLATE').replace('checkout=""','checkout="'+u+'"')
+ a.href=URL.createObjectURL(new Blob([Uint8Array.from(html,c=>c.charCodeAt(0))],{type:'text/html'}))
+ a.download='index.html'
+ a.click()
+ setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+ status.textContent='Website prepared for '+u+'. Open your download and check the purchase link.'
+}
+</script></html>

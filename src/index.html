@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slotform — Laser cut drawer divider generator | SVG &amp; DXF</title>
+<meta name="description" content="Design interlocking drawer dividers from your drawer dimensions. Preview the grid, test kerf, lay out laser cut parts on sheets and estimate your selling price.">
+<style>STYLE</style></head>
+<body>
+<header><nav><strong class="logo"><svg width="35" height="35" viewBox="0 0 36 36" fill="none" stroke="#2555e7" stroke-width="4" stroke-linejoin="round"><path d="M2 12 18 3l16 9-16 9zM2 18l16 9 16-9M2 24l16 9 16-9"/></svg>Slotform</strong>
+<button data-act="guide"><i>help</i> Build guide</button><button id="upgrade" data-act="buy">Workshop <i>up</i></button></nav></header>
+<main>
+<div class="headline"><div><h1>Drawer divider designer</h1><p>Design an interlocking grid, plan your cuts and price the job.</p></div><div class="tools"><button data-act="reset"><i>reset</i>Reset</button><button data-act="load" id="load">Open job</button><button data-act="save" id="save"><i>save</i>Save job</button></div></div>
+<div class="layout">
+<aside>
+<div class="section"><h2><i>box</i>Drawer interior <small>mm</small></h2>
+<div class="three" id="dims"></div>
+<div id="space"></div></div>
+<div class="section"><h2><i>grid</i>Compartments</h2><div class="two" id="counts"></div>
+<details id="custom"><summary>Unequal spacing</summary><p>Enter clear widths from the left and depths from the back in mm. Separate with commas. The last space takes the remainder. Leave blank for equal sizes.</p><div id="customFields"></div></details>
+</div>
+<div class="section"><h2><i>layers</i>Material &amp; fit</h2><div class="three" id="fit"></div>
+<button class="link" data-act="test"><i>download</i>Download fit test SVG</button></div>
+<div class="section"><h2><i>sheet</i>Sheet size <small>mm</small></h2><div class="two" id="sheet"></div>
+<p>5 mm border · 3 mm between paths</p></div>
+</aside>
+<div class="workspace">
+<div class="preview">
+<div class="bar"><div class="tabs"><button class="active" data-view="model"><i>box</i>3D preview</button><button data-view="parts"><i>sheet</i>Cut layout</button><button data-view="price"><i>coin</i>Pricing</button></div><button class="icon" data-act="expand" title="Toggle large view" aria-label="Toggle large view"><i>expand</i></button></div>
+<div id="model" class="view">
+<div id="drawing"></div>
+<div class="bottom"><span id="wood"><b></b> Birch ply</span><button data-act="explode" id="explode"><i>layers</i>Explode view</button></div>
+</div>
+<div id="parts" class="view" hidden><div id="sheets"></div></div>
+<div id="price" class="view" hidden><div id="costs"></div><div id="totals"></div><strong id="per"></strong><p>Use one currency throughout. Includes whole sheets. Machine time covers cut paths only. Add travel, setup, shipping and other costs manually. Excludes tax.</p></div>
+<div id="alert" role="alert" hidden></div>
+<div id="stats"></div>
+</div>
+<section class="export"><div><h2 id="exportTitle">Cut files</h2><p id="exportHint"></p></div><button id="download" data-act="export" class="primary"><i>download</i>Export files</button></section>
+<div id="sizes"></div>
+</div></div>
+<section id="offer"><div><small>SLOTFORM WORKSHOP</small><h2>One drawer or a whole order.</h2><p>Make custom layouts from 2 × 2 to 16 × 16. Batch up to 25 matching inserts. Get SVG and DXF sheets, a numbered assembly guide, reusable job files and a printable customer quote. Runs offline in your browser. Sell the physical dividers you make.</p></div><button class="primary" data-act="buy">Get Workshop · $29 <i>up</i></button></section>
+<section class="faq"><h2>Making laser cut drawer dividers</h2>
+<details><summary>How do I measure the drawer?</summary>Measure the narrowest inside width and depth at the height of your grid. Leave room for runners and hardware. Enter the finished divider height, checking that the drawer closes. Side clearance is subtracted at both ends of each strip. The drawer walls form the outside perimeter.</details>
+<details><summary>What are kerf and fit allowance?</summary>Kerf is the full width of material the beam removes. Measure yours on the exact stock and settings. Fit is the desired clearance across a finished slot. Positive is looser, negative is tighter. For example, 3 mm stock with +0.05 mm fit and 0.15 mm kerf gives a 2.90 mm path opening. Slot depth includes 0.10 mm relief per half. Test on scrap first.</details>
+<details><summary>How do the SVG and DXF files work?</summary>Use one format per sheet. Import at 1:1 in millimetres. Paths include kerf compensation. Turn off extra offsets and confirm dimensions before cutting. A strips have upward slots, B strips face down. Follow the assembly guide included with each job. Layouts can rotate parts and do not enforce grain direction.</details>
+<details><summary>What can I export for free?</summary>Fit samples and single equal 2 × 2 or 3 × 3 SVG grids are free at your own dimensions. Preview all layouts and cost estimates here. Workshop adds full export, DXF, saved jobs and quotes. You can sell finished items with either edition. Do not redistribute digital files.</details>
+</section>
+</main><footer><strong>Slotform</strong><span>Local processing · No accounts or file uploads</span><button data-act="legal">Notices</button></footer>
+<dialog><button data-act="close" class="icon close" aria-label="Close">✕</button><div id="message"></div></dialog>
+<input type="file" id="input" hidden accept=".json">
+<script>LIBRARY</script><script>
+const paid=EDITION,checkout=CHECKOUT,notices=LICENSES
+ENGINE
+DRAWING
+PROCODE
+INTERFACE
+</script></body></html>
